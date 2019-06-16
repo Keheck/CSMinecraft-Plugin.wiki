@@ -8,5 +8,5 @@ The formula looks like this: damage=distance*damageFalloff+highestDamage
 Hub values: These values are used by CSMinecraft to determine where to teleport players when a game stops.
 * world: The name of the world to teleport players to
 * x: The x-coordinate of the position
-* y: the y-coordinate of the position
-* z: the z-coordinate of the position
+* y: The y-coordinate of the position
+* z: The z-coordinate of the position
