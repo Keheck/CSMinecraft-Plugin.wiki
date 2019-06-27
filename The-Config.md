@@ -1,7 +1,7 @@
 There are various configurable values for CSMinecraft.
 
 Damage values: These values are used to calculate the damage for each player in the current game when the tnt explodes.
-The formula looks like this: damage=distance*damageFalloff+highestDamage (ex; The player is 10 blocks away, highest damage is 30 and the falloff is -1 dmg/block: damage=10*-1+30=-10+30=20 -> the player recieves 20 points, or 10 hearts, worth of damage)
+The formula looks like this: damage = distance x damageFalloff + highestDamage (ex; The player is 10 blocks away, highest damage is 30 and the falloff is -1 dmg/block: damage = 10 x -1 + 30= -10 + 30 = 20 -> the player recieves 20 points, or 10 hearts, worth of damage)
 * damageFalloff: Each block the subject of the calculation is away from the tnt, the damage drops by the given amount (direct distance is used).
 * highestDamage: The value repesents the damage recieved when stood 0 blocks away from the tnt.
 
