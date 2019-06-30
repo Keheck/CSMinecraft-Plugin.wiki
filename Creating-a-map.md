@@ -29,7 +29,7 @@ First, you need to define the boundaries of your map. Those are used by CSMinecr
 * Command: /csfinish <name>
 
 # Tips for creating a map
-* Although it might seem obvious that the map should be semetrical or the teams should be equal distance from both bombsites, the counter-terrorists need to be able to defend both bombsites and assert themselves before the terrorists arrive.
+* Although you might assume that the map should be semetrical or the teams should be equal distance from both bombsites, the counter-terrorists need to be able to defend both bombsites and assert themselves before the terrorists arrive.
 * You can test a map with another member of the server team with the two commands "/csforcestart" and "/csforcestop"
 
 # What you need to consider
